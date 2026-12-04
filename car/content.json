@@ -1,26 +1,26 @@
 {
   "site": "car",
-  "updated": "2026-10-27T10:40:44.552Z",
+  "updated": "2026-12-04T21:54:17.244Z",
   "showcase": {
-    "before": "images/slider-before.jpg",
-    "after": "images/slider-after.jpg"
+    "before": "https://harky39.github.io/on-the-spot-car-van-bodywork/images/slider-before.jpg",
+    "after": "https://harky39.github.io/on-the-spot-car-van-bodywork/images/slider-after.jpg"
   },
   "gallery": [
     {
       "id": "g1",
-      "image": "images/gallery-door-crack.jpg",
+      "image": "https://harky39.github.io/on-the-spot-car-van-bodywork/images/gallery-door-crack.jpg",
       "chip": "In progress",
       "caption": "Cracked door panel — stripped back and ready for repair"
     },
     {
       "id": "g2",
-      "image": "images/gallery-filler-wide.jpg",
+      "image": "https://harky39.github.io/on-the-spot-car-van-bodywork/images/gallery-filler-wide.jpg",
       "chip": "Before",
       "caption": "Impact-damaged door & quarter panel, filled and faired"
     },
     {
       "id": "g3",
-      "image": "images/gallery-filler-detail.jpg",
+      "image": "https://harky39.github.io/on-the-spot-car-van-bodywork/images/gallery-filler-detail.jpg",
       "chip": "Before",
       "caption": "Filling detail — smoothed and ready to prime & spray"
     }

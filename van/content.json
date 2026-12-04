@@ -1,9 +1,9 @@
 {
   "site": "van",
-  "updated": "2026-10-27T10:40:46.035Z",
+  "updated": "2026-12-04T21:54:17.244Z",
   "showcase": {
-    "before": "images/damage-1.jpg",
-    "after": "images/repaired-1.jpg"
+    "before": "https://harky39.github.io/on-the-spot-caravan-repairs/images/damage-1.jpg",
+    "after": "https://harky39.github.io/on-the-spot-caravan-repairs/images/repaired-1.jpg"
   },
   "gallery": [],
   "theme": "bento"
